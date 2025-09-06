@@ -1,0 +1,3 @@
+This project, "Eat Well, Feel Rad!!", is a diet optimization tool that uses Linear Programming to solve the classic diet problem. It finds the most cost-effective combination of foods to create nutritionally balanced meal plans tailored to an individual's specific needs.
+
+By taking a user's age, gender, and maximum budget as input, the program formulates a mathematical model to minimize the total cost of food while satisfying all essential dietary constraints, including protein, calories, carbohydrates, fat, and fiber. The solution, generated using the Gurobi Optimizer in a Python Jupyter Notebook, provides several optimal and personalized diet plans, giving users a variety of healthy and affordable options.
